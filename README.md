@@ -203,10 +203,10 @@ falls back to `index.html`.
 
 ## Known data caveats
 
-- 217 countries are shown. The converter drops 12 territories with no
+- 216 countries are shown. The converter drops 12 territories with no
   qualifying products. Seven countries have qualifying products but none with
   a BLS index, so their pages have an empty table and no product charts.
-- 844 tracked products have no monthly import series because there were no
+- 821 tracked products have no monthly import series because there were no
   imports in the year-earlier months to compare against. They don't appear in
   the "Import value by product" picker.
 - Small product flows can swing by thousands of percent. That is why the
